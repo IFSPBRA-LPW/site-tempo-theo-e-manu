@@ -1,0 +1,11 @@
+body{
+    background-color: #070B34;
+}
+h1{
+    font-size: 50px;
+}
+.textoPrincipal{
+    font-family: Calibri;
+    font-weight: bold;
+    color: white
+}
