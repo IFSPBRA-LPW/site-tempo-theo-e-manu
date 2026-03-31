@@ -1,11 +1,147 @@
-body{
-    background-color: #070B34;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
 }
-h1{
-    font-size: 50px;
+
+body {
+  background: #070c2b;
+  color: #fff;
 }
-.textoPrincipal{
-    font-family: Calibri;
-    font-weight: bold;
-    color: white
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 40px;
+}
+
+main {
+  padding: 20px 40px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 30px 0;
+}
+
+#sectionPesquisa {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+#lugar {
+  width: 350px;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: #1e244d;
+  color: #fff;
+}
+
+#buscar {
+  padding: 15px 20px;
+  border-radius: 12px;
+  border: none;
+  background: #5b7cfa;
+  color: white;
+}
+
+#sectionMaior {
+  display: flex;
+  gap: 25px;
+}
+
+#sectionEsquerda {
+  flex: 2;
+}
+
+#sectionDireita {
+  flex: 1;
+  background: #1e244d;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#sectionClima {
+  background: linear-gradient(135deg, #4f5bd5, #7a6cff);
+  padding: 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+#sectionClima p:last-child {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+#sectionInformacoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+#sectionInformacoes div {
+  background: #1e244d;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#sectionDias {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.dia {
+  background: #1e244d;
+  padding: 15px;
+  border-radius: 15px;
+  min-width: 90px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dia:hover {
+  background: #2a2f5c;
+}
+
+.ativo {
+  background: #5b7cfa;
+}
+
+.hora {
+  display: flex;
+  justify-content: space-between;
+  background: #2a2f5c;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  #sectionMaior {
+    flex-direction: column;
+  }
+
+  #sectionInformacoes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #lugar {
+    width: 100%;
+  }
+
+  #sectionPesquisa {
+    flex-direction: column;
+  }
 }
